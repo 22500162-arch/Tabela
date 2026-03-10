@@ -1,0 +1,330 @@
+*{padding: 0%;
+  margin: 0;}
+
+table{
+    margin: auto;
+    width: 80%;
+    height: 10vh;
+    margin-top: 2vh;
+}
+
+td{
+    width: 5%;
+    height: 9vh;
+   
+}
+h2{
+    margin: 0;
+}
+.num{
+    text-align: left;
+    position: absolute;
+}
+.borda{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(162, 0, 255);
+    transition: transform 0.3s ease;
+    font-size: 12.5px;
+}
+.borda:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.Hidrogênio:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+body{
+    background-color: black;
+    font-size: 15px;
+    font-weight: 15px;
+}
+.Hidrogênio{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: greenyellow;
+    transition: transform 0.3s ease;
+}
+.M_pt:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.M_pt{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(255, 136, 38);
+    transition: transform 0.3s ease;
+}
+.Ac{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(216, 228, 54);
+    transition: transform 0.3s ease;
+}
+.Ac:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.Mt{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(255, 0, 0);
+    transition: transform 0.3s ease;
+}
+.Mt:hover{
+     transform: scale(1.15);
+    background-color: black;
+    font-size: 17px;
+}
+.tremzinho{
+    color: white;
+    font-size: 20px;
+}
+.Om{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(0, 174, 255);
+    transition: transform 0.3s ease;
+}
+.Om:hover{
+     transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.Sm{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(0, 129, 0);
+    transition: transform 0.3s ease;
+}
+.Sm:hover{
+     transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.H{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(38, 0, 255);
+    transition: transform 0.3s ease;
+}
+.H:hover{
+     transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.L{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(0, 255, 221);
+    transition: transform 0.3s ease;
+}
+.L:hover{
+     transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.A{
+    text-align: center;
+    border: solid;
+    border-radius: 10%;
+    color: rgb(255, 0, 242);
+    transition: transform 0.3s ease;
+}
+.A:hover{
+     transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    background-color: black;
+    font-size: 17px;
+}
+.ALegend{
+    color: rgb(255, 0, 242);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.ALegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.LLegend{
+    color: rgb(0, 255, 221);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.LLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.MtLegend{
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.MtLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.OmLegend{
+    color: rgb(0, 174, 255);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.OmLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.container{
+    box-shadow:
+    0 0 10px greenyellow,
+    0 0 40px greenyellow;
+}
+
+.Container2{
+ box-shadow:
+    0 0 10px rgb(255, 136, 38),
+    0 0 40px rgb(255, 136, 38);
+}
+.Container3{
+    box-shadow:
+    0 0 10px rgb(216, 228, 54),
+    0 0 40px rgb(216, 228, 54);
+}
+.Container4{
+    box-shadow:
+    0 0 10px rgb(255, 0, 0),
+    0 0 40px rgb(255, 0, 0);
+}
+.Container5{
+    box-shadow:
+    0 0 0px rgb(0, 174, 255),
+    0 0 30px rgb(0, 174, 255);
+}
+.Container6{
+    box-shadow:
+    0 0 10px rgb(0, 129, 0),
+    0 0 40px rgb(0, 129, 0);
+}
+.Container7{
+    box-shadow:
+    0 0 10px greenyellow,
+    0 0 40px greenyellow;
+}
+.Container8{
+    box-shadow:
+    0 0 40px rgb(38, 0, 255),
+    0 0 40px rgb(38, 0, 255);
+}
+.Container9{
+    box-shadow:
+    0 0 10px rgb(162, 0, 255),
+    0 0 40px rgb(162, 0, 255);
+}
+.Container10{
+    box-shadow:
+    0 0 10px rgb(0, 255, 221),
+    0 0 40px rgb(0, 255, 221);
+}
+.Container11{
+    box-shadow:
+    0 0 10px rgb(255, 0, 242),
+    0 0 40px rgb(255, 0, 242);
+}
+.HidrogênioLegend{
+color: greenyellow;
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.HidrogênioLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.AcLegend{
+color: rgb(216, 228, 54);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.AcLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.M_ptLegend{
+color: rgb(255, 136, 38);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.M_ptLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.SmLegend{
+color: rgb(0, 129, 0);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.SmLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.HLegend{
+color: rgb(38, 0, 255);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.HLegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+.Nlegend{
+color: rgb(162, 0, 255);
+    font-size: 20px;
+    font-style: italic;
+    transition: transform 0.3s ease
+}
+.Nlegend:hover{
+    transform: scale(1.15);
+    backdrop-filter: blur(5px);
+    backdrop-filter: blur(10px);
+}
+
+
+
